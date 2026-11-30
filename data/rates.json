@@ -1,0 +1,163 @@
+{
+ "sample": false,
+ "updatedAt": "2026-11-30T09:00:00+09:00",
+ "source": "금감원 금융상품통합비교공시(11/15·10월분), 기사(9월), 각 은행 안내(7월). 금감원 키 등록 후 매일 자동 갱신",
+ "tax": {
+  "lowRate": 1.4
+ },
+ "products": [
+  {
+   "kind": "deposit",
+   "group": "bank1",
+   "inst": "경남은행",
+   "product": "The든든예금 시즌2",
+   "max": 4.1,
+   "base": 2.55,
+   "delta": 0,
+   "region": null,
+   "cond": "11/15 공시 · 신규고객·특판 우대 포함",
+   "url": "https://www.knbank.co.kr",
+   "src": "manual"
+  },
+  {
+   "kind": "deposit",
+   "group": "bank1",
+   "inst": "부산은행",
+   "product": "더 특판 정기예금",
+   "max": 4.1,
+   "base": 2.1,
+   "delta": 0,
+   "region": null,
+   "cond": "11/15 공시 · 알림동의·신규고객·특판 우대",
+   "url": "https://www.busanbank.co.kr",
+   "src": "manual"
+  },
+  {
+   "kind": "deposit",
+   "group": "bank1",
+   "inst": "전북은행",
+   "product": "JB 123 정기예금",
+   "max": 4.1,
+   "base": 3.5,
+   "delta": 0,
+   "region": null,
+   "cond": "11/15 공시 · 기본금리 1금융 최고",
+   "url": "https://www.jbbank.co.kr",
+   "src": "manual"
+  },
+  {
+   "kind": "deposit",
+   "group": "internet",
+   "inst": "카카오뱅크",
+   "product": "정기예금",
+   "max": 3.7,
+   "base": 3.7,
+   "delta": 0,
+   "region": null,
+   "cond": "9월 말 기준 · 우대조건 없음",
+   "url": "https://www.kakaobank.com",
+   "src": "manual"
+  },
+  {
+   "kind": "deposit",
+   "group": "bank1",
+   "inst": "NH농협은행",
+   "product": "NH올원e예금",
+   "max": 3.55,
+   "base": 3.55,
+   "delta": 0,
+   "region": null,
+   "cond": "9월 말 기준",
+   "url": "https://banking.nonghyup.com",
+   "src": "manual"
+  },
+  {
+   "kind": "deposit",
+   "group": "bank1",
+   "inst": "우리은행",
+   "product": "WON플러스예금",
+   "max": 3.8,
+   "base": 3.5,
+   "delta": 0,
+   "region": null,
+   "cond": "9월 말 기준 · 우대 충족 시 3.8%",
+   "url": "https://www.wooribank.com",
+   "src": "manual"
+  },
+  {
+   "kind": "savings",
+   "group": "internet",
+   "inst": "토스뱅크",
+   "product": "키워봐요 31일적금",
+   "max": 10.0,
+   "base": null,
+   "delta": 0,
+   "region": null,
+   "cond": "1개월 만기 · 10월 공시",
+   "url": "https://www.tossbank.com",
+   "src": "manual"
+  },
+  {
+   "kind": "savings",
+   "group": "internet",
+   "inst": "케이뱅크",
+   "product": "궁금한 적금",
+   "max": 6.7,
+   "base": 0.7,
+   "delta": 0,
+   "region": null,
+   "cond": "10월 공시 · 우대조건 다수",
+   "url": "https://www.kbanknow.com",
+   "src": "manual"
+  },
+  {
+   "kind": "parking",
+   "group": "bank1",
+   "inst": "전북은행",
+   "product": "씨드모아(고액우대)",
+   "max": 4.0,
+   "base": null,
+   "delta": 0,
+   "region": null,
+   "cond": "5천만 원 이상·우대 충족 시 · 7월 기준",
+   "url": "https://www.jbbank.co.kr",
+   "src": "manual"
+  },
+  {
+   "kind": "parking",
+   "group": "internet",
+   "inst": "카카오뱅크",
+   "product": "세이프박스",
+   "max": 1.6,
+   "base": 1.6,
+   "delta": 0,
+   "region": null,
+   "cond": "한도 1억 원 · 7월 기준",
+   "url": "https://www.kakaobank.com",
+   "src": "manual"
+  },
+  {
+   "kind": "parking",
+   "group": "internet",
+   "inst": "토스뱅크",
+   "product": "나눠모으기 통장",
+   "max": 1.4,
+   "base": 1.4,
+   "delta": 0,
+   "region": null,
+   "cond": "한도 없음 · 7월 기준(본통장 1.0%)",
+   "url": "https://www.tossbank.com",
+   "src": "manual"
+  }
+ ],
+ "groupLinks": {
+  "shinhyup": [
+   "신협 금리비교 공시",
+   "https://www.cu.co.kr/cu/ad/inrstCmpr/findInrst15CmprList.do?mi=201001"
+  ],
+  "mg": [
+   "새마을금고 금고별 금리",
+   "https://www.kfcc.co.kr/map/main.do"
+  ]
+ }
+}

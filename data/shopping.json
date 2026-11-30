@@ -1,0 +1,60 @@
+{
+ "sample": false,
+ "updatedAt": "2026-11-30T09:00:00+09:00",
+ "source": "뱅크샐러드·기사(2025.12~2026.11). 적립률은 멤버십 기본 혜택 기준",
+ "platforms": [
+  {
+   "key": "naver",
+   "name": "네이버",
+   "rate": 5.0,
+   "fee": 4900,
+   "url": "https://shopping.naver.com",
+   "parts": "플러스 멤버십: 네이버페이 결제 최대 5% 적립(비회원 1%), 멤버십데이 20만↑ +3%, 최대 4명 공유",
+   "card": "NH zgm.streaming(멤버십 무료)"
+  },
+  {
+   "key": "gmarket",
+   "name": "G마켓",
+   "rate": null,
+   "fee": 4900,
+   "url": "https://www.gmarket.co.kr",
+   "parts": "꼭 멤버십(적립형), 11/10 출시 ‘꼭 멤버십 라이프+’ 월 4,900원·디즈니+ 포함 · 적립률은 사이트 확인",
+   "card": "지마켓 꼭 현대카드"
+  },
+  {
+   "key": "coupang",
+   "name": "쿠팡",
+   "rate": null,
+   "fee": 7890,
+   "url": "https://www.coupang.com",
+   "parts": "와우 멤버십 월 7,890원: 무료배송·반품, 쿠팡이츠 무료배달 중심(적립형 아님)",
+   "card": "삼성 iD SELECT ALL(구독료 50%)"
+  },
+  {
+   "key": "11st",
+   "name": "11번가",
+   "rate": null,
+   "fee": null,
+   "url": "https://www.11st.co.kr",
+   "parts": "SKT 연계 ‘우주패스’ 멤버십, 그랜드십일절·카드사 즉시할인 중심",
+   "card": ""
+  },
+  {
+   "key": "toss",
+   "name": "토스",
+   "rate": null,
+   "fee": 0,
+   "url": "https://toss.im",
+   "parts": "토스쇼핑: 유료 멤버십 없음, 캐시백 이벤트형",
+   "card": ""
+  }
+ ],
+ "events": [
+  {
+   "platform": "G마켓",
+   "name": "꼭 멤버십 라이프+ 6개월 이용료 적립 이벤트",
+   "end": "2026-11-30",
+   "url": "https://www.gmarket.co.kr"
+  }
+ ]
+}

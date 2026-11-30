@@ -1,0 +1,421 @@
+{
+ "sample": false,
+ "estimate": true,
+ "updatedAt": "2026-11-30T09:00:00+09:00",
+ "source": "카드고릴라 2026 상반기·11월 인기순위, 뱅크샐러드(혜택). 피킹률은 관리비 25만·통신 10만·공과금 5만 가정의 추정치",
+ "buckets": [
+  0,
+  30,
+  50,
+  70,
+  100
+ ],
+ "issuers": [
+  {
+   "name": "신한카드",
+   "url": "https://www.shinhancard.com",
+   "cards": [
+    {
+     "name": "신한카드 Mr.Life",
+     "type": "신용",
+     "condition": "전월 30만 원 이상 · 관리비·할인건도 실적 인정",
+     "annualFee": 15000,
+     "picking": {
+      "0": 0,
+      "30": 3.0,
+      "50": 3.5,
+      "70": 3.0,
+      "100": 2.4
+     },
+     "status": "발급중",
+     "mgmtFee": true,
+     "utility": true,
+     "giftCard": false,
+     "summary": "공과금(전기·가스·통신) 10%, 편의점·병원·약국 10%, 야간 온라인쇼핑·음식점 10%, 주말 대형마트 10%"
+    },
+    {
+     "name": "신한카드 Discount Plan+",
+     "type": "신용",
+     "condition": "전월실적에 따라 월 3~10만 원 할인",
+     "annualFee": 50000,
+     "picking": {
+      "0": 0,
+      "30": 3.6,
+      "50": 4.2,
+      "70": 4.4,
+      "100": 4.6
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": true,
+     "giftCard": false,
+     "summary": "공과금 10%, 쇼핑 10%, 시간대별 카페·음식점·편의점·배달 10%, OTT·멤버십 20%"
+    }
+   ]
+  },
+  {
+   "name": "삼성카드",
+   "url": "https://www.samsungcard.com",
+   "cards": [
+    {
+     "name": "삼성 iD SELECT ALL 카드",
+     "type": "신용",
+     "condition": "혜택 선택형 · ‘국내 0.7%’ 옵션은 전월실적 없음",
+     "annualFee": 20000,
+     "picking": {
+      "0": 0.7,
+      "30": 3.0,
+      "50": 4.0,
+      "70": 3.6,
+      "100": 3.0
+     },
+     "status": "발급중",
+     "mgmtFee": true,
+     "utility": true,
+     "giftCard": false,
+     "summary": "택1: 국내 0.7% / 아파트관리비·통신 10% / 교육 10%, 택1: 온라인·의료·배달 7% / 음식점·편의점·마트·주유 7%, 쿠팡·네이버플러스 구독료 50%"
+    },
+    {
+     "name": "삼성카드 taptap O",
+     "type": "신용",
+     "condition": "전월 30만 원 이상",
+     "annualFee": 10000,
+     "picking": {
+      "0": 0,
+      "30": 3.0,
+      "50": 2.8,
+      "70": 2.3,
+      "100": 1.8
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "스타벅스 50% 또는 커피 30%, 쇼핑 7%, 대중교통·택시·통신 10%"
+    },
+    {
+     "name": "삼성카드 & MILEAGE PLATINUM(스카이패스)",
+     "type": "신용",
+     "condition": "전월실적 없이 1천원당 1마일 · 1마일=15원 환산",
+     "annualFee": 49000,
+     "picking": {
+      "0": 1.5,
+      "30": 0.5,
+      "50": 1.1,
+      "70": 1.3,
+      "100": 1.5
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "모든 가맹점 1천원당 1마일, 백화점·주유·커피·편의점·택시 추가 1마일(월 2천), 인천공항 라운지 연 2회"
+    },
+    {
+     "name": "모니모페이카드",
+     "type": "신용",
+     "condition": "모니모페이 결제 시 할인 · 한도는 상품설명서 확인",
+     "annualFee": null,
+     "picking": {
+      "0": 0,
+      "30": 3.5,
+      "50": 3.0,
+      "70": 2.5,
+      "100": 2.0
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "모니모페이 국내 결제 10~15%, OTT·멤버십 구독료 50%"
+    }
+   ]
+  },
+  {
+   "name": "현대카드",
+   "url": "https://www.hyundaicard.com",
+   "cards": [
+    {
+     "name": "현대카드ZERO Edition3(할인형)",
+     "type": "신용",
+     "condition": "전월실적·할인한도 없음",
+     "annualFee": 15000,
+     "picking": {
+      "0": 0.8,
+      "30": 0.38,
+      "50": 0.55,
+      "70": 0.62,
+      "100": 0.68
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "국내외 모든 가맹점 0.8% 할인"
+    },
+    {
+     "name": "알파벳카드S",
+     "type": "신용",
+     "condition": "할인한도·실적은 상품설명서 확인",
+     "annualFee": null,
+     "picking": {
+      "0": 0,
+      "30": 3.0,
+      "50": 3.0,
+      "70": 2.5,
+      "100": 2.0
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "온라인몰·대형마트·백화점 10%, 커피·편의점·대중교통 5%"
+    }
+   ]
+  },
+  {
+   "name": "KB국민카드",
+   "url": "https://card.kbcard.com",
+   "cards": [
+    {
+     "name": "KB국민 My WE:SH 카드",
+     "type": "신용",
+     "condition": "실적 부족 시 연 2회 ‘실적 채워드림’",
+     "annualFee": 15000,
+     "picking": {
+      "0": 0,
+      "30": 3.5,
+      "50": 3.0,
+      "70": 2.5,
+      "100": 2.0
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": true,
+     "giftCard": false,
+     "summary": "KB Pay 10%, 음식점·편의점 10%, 이동통신 10%, OTT 30%"
+    },
+    {
+     "name": "KB국민 굿데이카드",
+     "type": "신용",
+     "condition": "전월 60만↑ 생활 10%, 120만↑ 학원·휘트니스 10%",
+     "annualFee": null,
+     "picking": {
+      "0": 0,
+      "30": 1.5,
+      "50": 1.8,
+      "70": 3.0,
+      "100": 2.8
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": true,
+     "giftCard": false,
+     "summary": "주유 리터당 60원, 통신 10%, 교통 또는 택시 10%, 음식점·커피·편의점·약국 10%"
+    },
+    {
+     "name": "KB국민 WE:SH ALL",
+     "type": "신용",
+     "condition": "전월실적 없이 국내 1% 할인",
+     "annualFee": 20000,
+     "picking": {
+      "0": 1.0,
+      "30": 0.44,
+      "50": 0.67,
+      "70": 0.76,
+      "100": 0.83
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "국내 1%, 해외 2%, 쇼핑 멤버십 50%(월 3천 원), 디지털 구독 10%, 이동통신 5%"
+    }
+   ]
+  },
+  {
+   "name": "롯데카드",
+   "url": "https://www.lottecard.co.kr",
+   "cards": [
+    {
+     "name": "LOCA 365 카드",
+     "type": "신용",
+     "condition": "전월 50만 원 이상 · 할인건 실적 인정 · 월 최대 36,500원",
+     "annualFee": 20000,
+     "picking": {
+      "0": 0,
+      "30": 0,
+      "50": 4.5,
+      "70": 4.0,
+      "100": 3.5
+     },
+     "status": "발급중",
+     "mgmtFee": true,
+     "utility": true,
+     "giftCard": false,
+     "summary": "아파트관리비·도시가스·전기 10%, 대중교통·통신·배달앱 10%, 보험료·학습지 10%"
+    }
+   ]
+  },
+  {
+   "name": "우리카드",
+   "url": "https://pc.wooricard.com",
+   "cards": [
+    {
+     "name": "카드의정석2 SUPER",
+     "type": "신용",
+     "condition": "전월실적 없이 2% (월 할인한도 10만 원)",
+     "annualFee": 30000,
+     "picking": {
+      "0": 2.0,
+      "30": 1.17,
+      "50": 1.5,
+      "70": 1.64,
+      "100": 1.75
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "국내외 모든 가맹점 2%, 해외결제 수수료 면제"
+    },
+    {
+     "name": "카드의정석 SHOPPING+",
+     "type": "신용",
+     "condition": "할인한도는 상품설명서 확인",
+     "annualFee": 10000,
+     "picking": {
+      "0": 0,
+      "30": 3.0,
+      "50": 3.0,
+      "70": 2.4,
+      "100": 1.9
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "온·오프라인 쇼핑 10%(간편결제 시 최대 15%), 스타벅스·폴바셋 10%"
+    }
+   ]
+  },
+  {
+   "name": "하나카드",
+   "url": "https://www.hanacard.co.kr",
+   "cards": [
+    {
+     "name": "MOVING카드 ALLDAY모드",
+     "type": "신용",
+     "condition": "전월실적 없음 · 3일 연속 사용 시 2배 · 통합 5만점",
+     "annualFee": null,
+     "picking": {
+      "0": 2.0,
+      "30": 1.8,
+      "50": 1.8,
+      "70": 1.7,
+      "100": 1.5
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "쇼핑·배달앱 2%, 대중교통·택시 3% 적립"
+    }
+   ]
+  },
+  {
+   "name": "NH농협카드",
+   "url": "https://card.nonghyup.com",
+   "cards": [
+    {
+     "name": "NH농협 zgm.streaming",
+     "type": "신용",
+     "condition": "전월 40만 원 이상 · 월 최대 2만 원",
+     "annualFee": 12000,
+     "picking": {
+      "0": 0,
+      "30": 0,
+      "50": 2.8,
+      "70": 2.2,
+      "100": 1.6
+     },
+     "status": "발급중",
+     "mgmtFee": false,
+     "utility": false,
+     "giftCard": false,
+     "summary": "쿠팡와우·네이버플러스 등 멤버십 통합 7천 원, 스트리밍 50%, 스타벅스 50%"
+    }
+   ]
+  }
+ ],
+ "combos": {
+  "0": {
+   "monthly": 7500,
+   "rows": [
+    {
+     "card": "카드의정석2 SUPER",
+     "use": "모든 결제 2%",
+     "spend": "50만(가정)",
+     "benefit": 7500
+    }
+   ]
+  },
+  "30": {
+   "monthly": 9000,
+   "rows": [
+    {
+     "card": "신한 Mr.Life",
+     "use": "통신·공과금·주말마트",
+     "spend": "30만",
+     "benefit": 9000
+    }
+   ]
+  },
+  "50": {
+   "monthly": 22500,
+   "rows": [
+    {
+     "card": "LOCA 365",
+     "use": "관리비·공과금·통신·배달",
+     "spend": "50만",
+     "benefit": 22500
+    }
+   ]
+  },
+  "70": {
+   "monthly": 25500,
+   "rows": [
+    {
+     "card": "LOCA 365",
+     "use": "관리비·공과금·통신",
+     "spend": "50만",
+     "benefit": 22500
+    },
+    {
+     "card": "MOVING ALLDAY",
+     "use": "쇼핑·배달·교통",
+     "spend": "20만",
+     "benefit": 3000
+    }
+   ]
+  },
+  "100": {
+   "monthly": 37500,
+   "rows": [
+    {
+     "card": "LOCA 365",
+     "use": "관리비·공과금·통신",
+     "spend": "50만",
+     "benefit": 22500
+    },
+    {
+     "card": "삼성 iD SELECT ALL",
+     "use": "마트·주유·음식점",
+     "spend": "50만",
+     "benefit": 15000
+    }
+   ]
+  }
+ },
+ "compareUrl": "https://www.card-gorilla.com"
+}
